@@ -1,0 +1,29 @@
+/* Fonts travel with the folder, so the prototype looks right without internet. All are under the SIL Open Font License. */
+@font-face{font-family:'Figtree';font-weight:400;font-display:swap;src:url(../assets/fonts/Figtree400.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-weight:600;font-display:swap;src:url(../assets/fonts/Figtree600.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-weight:700;font-display:swap;src:url(../assets/fonts/Figtree700.woff2) format('woff2')}
+@font-face{font-family:'Hind Siliguri';font-weight:400;font-display:swap;src:url(../assets/fonts/HindSiliguri400.woff2) format('woff2')}
+@font-face{font-family:'Hind Siliguri';font-weight:600;font-display:swap;src:url(../assets/fonts/HindSiliguri600.woff2) format('woff2')}
+@font-face{font-family:'Hind Siliguri';font-weight:700;font-display:swap;src:url(../assets/fonts/HindSiliguri700.woff2) format('woff2')}
+@font-face{font-family:'Hind';font-weight:400;font-display:swap;src:url(../assets/fonts/Hind400.woff2) format('woff2')}
+@font-face{font-family:'Hind';font-weight:600;font-display:swap;src:url(../assets/fonts/Hind600.woff2) format('woff2')}
+@font-face{font-family:'Hind';font-weight:700;font-display:swap;src:url(../assets/fonts/Hind700.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Sans Arabic';font-weight:400;font-display:swap;src:url(../assets/fonts/IBMPlexSansArabic400.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Sans Arabic';font-weight:600;font-display:swap;src:url(../assets/fonts/IBMPlexSansArabic600.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Sans Arabic';font-weight:700;font-display:swap;src:url(../assets/fonts/IBMPlexSansArabic700.woff2) format('woff2')}
+@font-face{font-family:'Noto Nastaliq Urdu';font-weight:400;font-display:swap;src:url(../assets/fonts/NotoNastaliqUrdu400.woff2) format('woff2')}
+@font-face{font-family:'Noto Nastaliq Urdu';font-weight:700;font-display:swap;src:url(../assets/fonts/NotoNastaliqUrdu700.woff2) format('woff2')}
+@font-face{font-family:'Noto Naskh Arabic';font-weight:400;font-display:swap;src:url(../assets/fonts/NotoNaskhArabic400.woff2) format('woff2')}
+@font-face{font-family:'Noto Naskh Arabic';font-weight:600;font-display:swap;src:url(../assets/fonts/NotoNaskhArabic600.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans SC';font-weight:400;font-display:swap;src:url(../assets/fonts/NotoSansSC400.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans SC';font-weight:600;font-display:swap;src:url(../assets/fonts/NotoSansSC600.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans SC';font-weight:700;font-display:swap;src:url(../assets/fonts/NotoSansSC700.woff2) format('woff2')}
+@font-face{font-family:'Hind Vadodara';font-weight:600;font-display:swap;src:url(../assets/fonts/HindVadodara600.woff2) format('woff2')}
+@font-face{font-family:'Hind Guntur';font-weight:600;font-display:swap;src:url(../assets/fonts/HindGuntur600.woff2) format('woff2')}
+@font-face{font-family:'Hind Madurai';font-weight:600;font-display:swap;src:url(../assets/fonts/HindMadurai600.woff2) format('woff2')}
+@font-face{font-family:'Mukta Mahee';font-weight:600;font-display:swap;src:url(../assets/fonts/MuktaMahee600.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans Kannada';font-weight:600;font-display:swap;src:url(../assets/fonts/NotoSansKannada600.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans Malayalam';font-weight:600;font-display:swap;src:url(../assets/fonts/NotoSansMalayalam600.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans Oriya';font-weight:600;font-display:swap;src:url(../assets/fonts/NotoSansOriya600.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans Meetei Mayek';font-weight:600;font-display:swap;src:url(../assets/fonts/NotoSansMeeteiMayek600.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans Ol Chiki';font-weight:600;font-display:swap;src:url(../assets/fonts/NotoSansOlChiki600.woff2) format('woff2')}

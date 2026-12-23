@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Phone: before signing · Tiketo</title>
+<link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/style.css">
+<script src="../js/start.js"></script>
+</head>
+<body data-page="signature-consent" data-kind="phone">
+
+<div id="screen"></div>
+
+<!-- Phone -->
+<template id="desktop">
+<div class="tokens" style="width:100%;min-height:var(--vh);box-sizing:border-box;background:var(--bg);color:var(--text);font-family:'Figtree','Hind Siliguri',sans-serif;font-size:16px;line-height:1.55;position:relative;overflow:clip">
+<div style="min-height:var(--vh);display:flex;flex-direction:column"><header style="display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--surface);border-bottom:1px solid var(--line)"><span aria-hidden="true" style="width:40px;height:40px;border-radius:12px;background:#1F3B6B;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex:none">MS</span><span style="flex:1;font-weight:700">Meghna Sky Travels</span><button data-do="open:language" type="button" aria-label="Language: English" style="width:44px;height:44px;border:0;background:transparent;color:var(--text);padding:0;display:inline-flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="flex:none;"><circle cx="12" cy="12" r="10"></circle> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path> <path d="M2 12h20"></path></svg></button>
+</header>
+<main style="flex:1;padding:24px 16px;display:flex;flex-direction:column;gap:20px"><div style="display:flex;flex-direction:column;gap:8px;min-width:0;"><h1 style="margin:0;font-size:30px;font-weight:700;line-height:1.25;letter-spacing:-.02em;text-wrap:balance;">Please sign this paper</h1>
+<p style="margin:0;font-size:16px;color:var(--muted);">Nadia Rahman asks for your signature.</p>
+</div><div style="background:var(--surface);border-radius:20px;padding:16px;box-sizing:border-box;min-width:0;"><div style="margin-top:-12px"></div><div style="border-top:1px solid var(--line);padding:12px 0"><div style="font-size:14px;color:var(--muted)">Paper</div><div style="font-weight:600">Travel consent form, 1 page</div></div><div style="border-top:1px solid var(--line);padding:12px 0"><div style="font-size:14px;color:var(--muted)">Why</div><div style="font-weight:600">So we can apply for the visa for you</div></div><div style="border-top:1px solid var(--line);padding:12px 0"><div style="font-size:14px;color:var(--muted)">Signer</div><div style="font-weight:600">Md Karim Rahim</div></div><button data-do="soon" type="button" style="min-height:48px;width:100%;padding:0 24px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;border:1px solid var(--field-line);background:var(--surface);color:var(--text);font-weight:600;font-size:16px;line-height:1.35;flex:none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="flex:none;"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path> <path d="M14 2v4a2 2 0 0 0 2 2h4"></path> <path d="M10 9H8"></path> <path d="M16 13H8"></path> <path d="M16 17H8"></path></svg><span>Read the paper</span></button>
+</div><button type="button" role="checkbox" aria-checked="{{ ok }}" data-on-click="tick" style="display:flex;gap:12px;align-items:flex-start;text-align:left;border:1px solid {{ okb }};border-radius:14px;background:var(--surface);color:var(--text);padding:14px;width:100%"><span aria-hidden="true" style="width:24px;height:24px;box-sizing:border-box;border-radius:6px;border:1px solid {{ okb }};background:{{ okg }};display:inline-flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--on-primary)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="flex:none;"><path d="M20 6 9 17l-5-5"></path></svg></span><span>I have read the paper and agree to sign it on this phone.</span></button>
+<div style="display:flex;align-items:center;gap:8px;min-width:0;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="flex:none;"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path> <path d="m9 12 2 2 4-4"></path></svg><p style="margin:0;font-size:14px;color:var(--muted);">We save the time and this phone type with your signature.</p>
+</div></main>
+<div style="padding:16px;background:var(--surface);border-top:1px solid var(--line);display:flex;flex-direction:column;gap:4px"><button data-go="signature-sign.html" type="button" aria-disabled="{{ nok }}" style="min-height:48px;border:0;border-radius:99px;font-weight:600;background:{{ cbg }};color:{{ cfg }}">Continue to sign</button>
+<button data-do="back" type="button" style="min-height:48px;width:100%;padding:0 24px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;border:1px solid transparent;background:transparent;color:var(--primary);font-weight:600;font-size:16px;line-height:1.35;flex:none"><span>I do not want to sign</span></button>
+</div></div>
+</div>
+</template>
+
+<script src="../js/app.js"></script>
+<script src="../js/dialogs.js"></script>
+<script>
+Tiketo.screens.desktop = class extends TiketoScreen {
+state = { ok: false };
+renderVals() { const s = this.state; return { ok: s.ok ? 'true' : 'false', nok: s.ok ? 'false' : 'true', tick: () => this.setState({ ok: !s.ok }), okb: s.ok ? 'var(--primary)' : 'var(--field-line)', okg: s.ok ? 'var(--primary)' : 'var(--surface)', cbg: s.ok ? 'var(--primary)' : 'var(--surface-2)', cfg: s.ok ? 'var(--on-primary)' : 'var(--muted)' }; }
+};
+Tiketo.start();
+</script>
+</body>
+</html>

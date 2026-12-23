@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Phone: sign here · Tiketo</title>
+<link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/style.css">
+<script src="../js/start.js"></script>
+</head>
+<body data-page="signature-sign" data-kind="phone">
+
+<div id="screen"></div>
+
+<!-- Phone -->
+<template id="desktop">
+<div class="tokens" style="width:100%;min-height:var(--vh);box-sizing:border-box;background:var(--bg);color:var(--text);font-family:'Figtree','Hind Siliguri',sans-serif;font-size:16px;line-height:1.55;position:relative;overflow:clip">
+<div style="height:390px;box-sizing:border-box;padding:8px 24px 16px;display:flex;flex-direction:column;gap:8px"><div style="display:flex;align-items:center;gap:8px"><button data-go="signature-consent.html" type="button" aria-label="Close" style="position:relative;width:44px;height:44px;padding:0;border:0;border-radius:999px;background:transparent;color:var(--text);display:inline-flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="flex:none;"><path d="M18 6 6 18"></path> <path d="m6 6 12 12"></path></svg></button>
+<span style="flex:1;line-height:1.35"><h1 style="margin:0;font-size:inherit;display:block;font-weight:700">Sign across the screen</h1>
+<span style="font-size:14px;color:var(--muted)">Travel consent form, Meghna Sky Travels</span></span><button type="button" data-on-click="clear" style="min-height:44px;padding:0 16px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;border:1px solid var(--field-line);background:var(--surface);color:var(--text);font-weight:600;font-size:14px;line-height:1.35;flex:none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="flex:none;"><path d="m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21"></path> <path d="M22 21H7"></path> <path d="m5 11 9 9"></path></svg><span>Clear</span></button>
+<span style="opacity:{{ has }}"><button data-go="signature-done.html" type="button" style="min-height:44px;padding:0 16px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;border:1px solid transparent;background:var(--primary);color:var(--on-primary);font-weight:600;font-size:14px;line-height:1.35;flex:none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="flex:none;"><path d="M20 6 9 17l-5-5"></path></svg><span>Done</span></button>
+</span></div><div style="position:relative;background:#FFFFFF;border:1px solid var(--field-line);border-radius:20px;overflow:hidden"><svg role="img" aria-label="Signature area" viewBox="0 0 800 302" data-on-pointerdown="pd" data-on-pointermove="pm" data-on-pointerup="pu" data-on-pointerleave="pu" preserveAspectRatio="none" style="display:block;width:100%;height:302px;touch-action:none;cursor:crosshair"><path d="M40 250H760" stroke="#7488A6" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round" fill="none"></path></svg><div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;background-image:{{ bg }};background-size:100% 100%"></div><span aria-hidden="true" style="position:absolute;left:0;right:0;bottom:14px;text-align:center;font-size:14px;color:#50617C;pointer-events:none;display:{{ ph }}">Sign here</span></div></div>
+</div>
+</template>
+
+<script src="../js/app.js"></script>
+<script src="../js/dialogs.js"></script>
+<script>
+Tiketo.screens.desktop = class extends TiketoScreen {
+state = { d: "M133 191C147 142 161 99 180 56M138 86C178 37 264 37 256 80C248 118 200 123 175 123C206 140 222 175 259 186M334 142C306 132 284 167 298 180C320 188 340 156 346 142C337 164 334 183 351 180C379 161 404 96 407 61C393 96 379 150 374 186C388 153 407 137 418 142C427 150 410 180 427 183C444 177 455 156 460 142C452 164 452 183 469 180C483 167 491 150 497 142C494 158 488 175 486 186C500 153 516 137 528 142C533 153 522 172 522 186C536 153 553 137 564 142C572 153 556 177 572 183C609 177 640 156 676 150", on: false, w: 6 };
+renderVals() { const s = this.state, r = {};
+const pt = (e) => { const b = e.currentTarget.getBoundingClientRect(); return Math.round((e.clientX - b.left) / b.width * 800) + ' ' + Math.round((e.clientY - b.top) / b.height * 302); };
+r.pd = (e) => this.setState({ d: this.state.d + 'M' + pt(e), on: true }); r.pm = (e) => { if (this.state.on) this.setState({ d: this.state.d + 'L' + pt(e) }); }; r.pu = () => { if (this.state.on) this.setState({ on: false }); }; r.clear = () => this.setState({ d: '', on: false }); r.d = s.d || 'M0 0'; r.ph = s.d ? 'none' : 'block'; r.ink = s.ink || '#12213A'; r.sw = s.w || 5; r.bg = 'url(data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 302" preserveAspectRatio="none"><path d="' + r.d + '" fill="none" stroke="' + r.ink + '" stroke-width="' + r.sw + '" stroke-linecap="round" stroke-linejoin="round"/></svg>') + ')'; r.has = s.d ? '1' : '.5';
+return r; }
+};
+Tiketo.start();
+</script>
+</body>
+</html>

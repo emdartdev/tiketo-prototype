@@ -1,0 +1,8 @@
+Tiketo prototype
+
+1. Unzip the whole folder first. Do not open it from inside the zip.
+2. Double-click index.html. It opens in your browser. No internet is needed.
+3. To jump to any screen, open all-screens.html.
+
+This is a preview. Names, tickets and amounts are samples. Nothing is read, saved, sent or paid.
+Words in [BRACKETS], like [PRICE], are still to be decided.
