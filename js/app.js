@@ -138,12 +138,12 @@ window.Tiketo = { screens: {}, dialogs: {}, pages: [], languages: [], current: n
   }
   const MENUS = {
     row: rowMenu,
-    admin: () => T.pages.filter((p) => p.s === 'Admin panel' && !/admin-(agency|access|tool-add)$/.test(p.n)).map((p) => [p.t, p.n, p.n === page]).concat(['-', ['Theme', 'menu:theme'], ['Agency side', 'home'], ['All preview screens', 'screens']]),
-    me: () => [['Your profile', 'settings-profile'], ['Settings', 'settings-agency'], ['Language', 'open:language'], ['Theme', 'menu:theme'], '-', kind === 'admin' ? ['Agency side', 'home'] : ['Admin panel', 'admin'], ['All preview screens', 'screens'], '-', ['Log out', 'login']],
+    admin: () => T.pages.filter((p) => p.s === 'Admin panel' && !/admin-(agency|access|tool-add)$/.test(p.n)).map((p) => [p.t, p.n, p.n === page]).concat(['-', ['Theme', 'menu:theme'], ['Agency side', 'home'], ['View site', 'index'], ['All preview screens', 'screens']]),
+    me: () => [['Your profile', 'settings-profile'], ['Settings', 'settings-agency'], ['Language', 'open:language'], ['Theme', 'menu:theme'], '-', kind === 'admin' ? ['Agency side', 'home'] : ['Admin panel', 'admin'], ['View site', 'index'], ['All preview screens', 'screens'], '-', ['Log out', 'login']],
     agency: () => [['Meghna Sky Travels', 'home', true], ['Agency profile', 'settings-agency'], ['Team and roles', 'settings-team'], ['Brand kit', 'brand-kit']],
     theme: () => ['light', 'dark', 'system'].map((t) => [t[0].toUpperCase() + t.slice(1), () => setTheme(t), window.tiketoTheme === t]),
     'new': () => [['Read a ticket', 'ticket-read'], ['Make a ticket', 'ticket-maker'], ['Work out a refund', 'calc-refund'], ['Check a passport', 'passport'], ['Add a due', 'due-add']],
-    more: () => [['Clients', 'clients'], ['Dues', 'dues'], ['Settings', 'settings-agency'], ['Language', 'open:language'], ['Theme', 'menu:theme'], '-', ['All preview screens', 'screens'], ['Log out', 'login']],
+    more: () => [['Clients', 'clients'], ['Dues', 'dues'], ['Settings', 'settings-agency'], ['Language', 'open:language'], ['Theme', 'menu:theme'], '-', ['View site', 'index'], ['All preview screens', 'screens'], ['Log out', 'login']],
     site: () => [['Tools', 'tools'], ['Pricing', 'pricing'], ['Help', 'help'], ['Contact', 'contact'], '-', ['Log in', 'login'], ['Start free', 'signup'], '-', ['All preview screens', 'screens']],
     share: () => [['Send on WhatsApp', 'toast:This is a preview, so nothing is sent.'], ['Copy link', 'copylink'], ['Send by email', 'toast:This is a preview, so nothing is sent.']],
     ticketshare: () => [['See what the passenger sees', 'ticket-shared'], ['Send on WhatsApp', 'toast:This is a preview, so nothing is sent.'], ['Copy link', 'copylink'], ['Save PDF', 'toast:This is a preview, so no file is saved.']],
@@ -306,7 +306,7 @@ window.Tiketo = { screens: {}, dialogs: {}, pages: [], languages: [], current: n
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', paintTheme);
 
   let folded = null;
-  const side = () => $$('#screen nav').find((n) => /width:(248|7\d|8\d)px/.test(n.getAttribute('style')) && n.parentElement.matches('#screen > div > div'));
+  const side = () => $$('#screen nav').find((n) => /width:(248|7\d|8\d)px/.test(n.getAttribute('style')) && n.parentElement.matches('#screen > div > div, #screen > div > div > div'));
   function foldSidebar() { const n = side(); if (!n) return; folded = !n.classList.contains('folded'); try { sessionStorage.setItem('tiketo-side', folded ? '1' : '0'); } catch (e) {} shell(); }
   /* Which tab of the bottom bar is lit */
   const TAB = /^home/.test(page) ? 0 : /^files?$/.test(page) ? 3 : /^(client|due|payment|reminder|settings|plans|checkout)/.test(page) ? 4 : 1;

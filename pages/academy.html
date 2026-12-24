@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tiketo Academy · Tiketo</title>
+<link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/style.css">
+<script src="../js/start.js"></script>
+</head>
+<body data-page="academy" data-kind="site">
+
+<div id="screen"></div>
+
+<!-- Desktop -->
+<template id="desktop">
+<div class="tokens" style="width:100%;min-height:var(--vh);box-sizing:border-box;background:var(--bg);color:var(--text);font-family:'Figtree','Hind Siliguri',sans-serif;font-size:16px;line-height:1.55;position:relative;overflow:clip">
+<div style="width:100%;max-width:1248px;margin:0 auto;box-sizing:border-box;padding:16px 24px;"><div class="only-phone" style="width:100%"><header class="tokens" style="background:var(--surface);color:var(--text);border-radius:999px;min-height:60px;padding-block:4px;padding-inline:20px 8px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;gap:4px" ><img class="logo-light" src="../assets/logo.png" alt="Tiketo" width="89" height="24" style="height:24px;width:auto;flex:none"><img class="logo-dark" src="../assets/icon.png" alt="Tiketo" width="36" height="36" style="width:36px;height:36px;border-radius:9px;flex:none"><span style="flex:1"></span><button data-do="open:language" type="button" aria-label="English" style="position:relative;width:44px;height:44px;padding:0;border:0;border-radius:999px;background:transparent;color:var(--text);display:inline-flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="flex:none;"><circle cx="12" cy="12" r="10"></circle> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path> <path d="M2 12h20"></path></svg></button>
+<button data-do="menu:site" type="button" aria-label="Menu" style="position:relative;width:44px;height:44px;padding:0;border:0;border-radius:999px;background:transparent;color:var(--text);display:inline-flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="flex:none;"><line x1="4" x2="20" y1="12" y2="12"></line> <line x1="4" x2="20" y1="6" y2="6"></line> <line x1="4" x2="20" y1="18" y2="18"></line></svg></button>
+</header>
+</div><header class="tokens only-wide" style="background:var(--surface);color:var(--text);border-radius:999px;min-height:72px;padding-block:8px;padding-inline:28px 12px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;gap:8px" ><img class="logo-light" src="../assets/logo.png" alt="Tiketo" width="97" height="26" style="height:26px;width:auto;flex:none"><img class="logo-dark" src="../assets/icon.png" alt="Tiketo" width="39" height="39" style="width:39px;height:39px;border-radius:9px;flex:none"><nav aria-label="Site" style="display:flex;margin-inline-start:24px"><a href="tools.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 16px;text-decoration:none;font-weight:600;color:var(--text)">Tools</a>
+<a href="pricing.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 16px;text-decoration:none;font-weight:600;color:var(--text)">Pricing</a>
+<a href="help.html" aria-current="page" style="display:inline-flex;align-items:center;min-height:44px;padding:0 16px;text-decoration:none;font-weight:600;color:var(--primary)">Help</a>
+</nav>
+<span style="flex:1"></span><button data-do="open:language" type="button" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border:0;background:transparent;color:var(--text);font-weight:600"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="flex:none;"><circle cx="12" cy="12" r="10"></circle> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path> <path d="M2 12h20"></path></svg>English</button>
+<button data-go="help-article.html" type="button" aria-label="Theme" style="position:relative;width:44px;height:44px;padding:0;border:0;border-radius:999px;background:transparent;color:var(--text);display:inline-flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="flex:none;"><circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2"></path> <path d="M12 20v2"></path> <path d="m4.93 4.93 1.41 1.41"></path> <path d="m17.66 17.66 1.41 1.41"></path> <path d="M2 12h2"></path> <path d="M20 12h2"></path> <path d="m6.34 17.66-1.41 1.41"></path> <path d="m19.07 4.93-1.41 1.41"></path></svg></button>
+<button data-go="login.html" type="button" style="min-height:48px;padding:0 24px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;border:1px solid transparent;background:transparent;color:var(--primary);font-weight:600;font-size:16px;line-height:1.35;flex:none"><span>Log in</span></button>
+<button data-go="signup.html" type="button" style="min-height:48px;padding:0 24px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;border:1px solid var(--field-line);background:var(--surface);color:var(--text);font-weight:600;font-size:16px;line-height:1.35;flex:none"><span>Start free</span></button>
+</header>
+</div>
+<main class="about"><div class="about-copy"><h1>Learn the work of a travel agency.</h1><p>Tiketo Academy is for people who work at a travel agency, or want to. Lessons use sample tickets, so you can make mistakes safely.</p>
+<div class="way-acts"><a class="btn btn-main" href="contact.html">Ask about a course</a></div><dl class="facts"><div><dt>Courses</dt><dd>[COURSE LIST]</dd></div><div><dt>Price</dt><dd>[PRICE]</dd></div><div><dt>Next class</dt><dd>[DATE]</dd></div></dl></div>
+<section class="demo" aria-label="Sample question"><h2>Which one is the PNR?</h2><p>Pick one. This is a sample question.</p><div class="demo-pick" role="group" aria-label="Answers"><button type="button" class="btn btn-line" aria-pressed="{{ p0 }}" data-on-click="k0">000 2400000001</button><button type="button" class="btn btn-line" aria-pressed="{{ p1 }}" data-on-click="k1">K7M4QP</button><button type="button" class="btn btn-line" aria-pressed="{{ p2 }}" data-on-click="k2">XX 201</button></div>
+<p class="demo-say" aria-live="polite">{{ say }}</p></section></main>
+<footer class="tokens-dark" style="background:var(--bg);color:var(--text)"><div style="width:100%;max-width:1248px;margin:0 auto;box-sizing:border-box;padding:80px 24px;"><div style="display:flex;flex-wrap:wrap;gap:64px"><div style="display:flex;flex-direction:column;gap:16px;min-width:0;flex:1 1 360px"><img src="../assets/icon.png" alt="Tiketo" width="56" height="56" style="display:block;width:56px;height:56px;border-radius:14px;flex:none"><p style="margin:0;font-size:18px;color:var(--text);">Any ticket in. Your brand out.</p>
+<div style="display:flex;align-items:center;gap:8px;min-width:0;"><button data-do="open:language" type="button" style="min-height:40px;padding:0 16px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;border:1px solid var(--field-line);background:var(--surface);color:var(--text);font-weight:600;font-size:14px;line-height:1.35;flex:none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="flex:none;"><circle cx="12" cy="12" r="10"></circle> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path> <path d="M2 12h20"></path></svg><span>English</span></button>
+<button data-do="menu:theme" type="button" style="min-height:40px;padding:0 16px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;border:1px solid var(--field-line);background:var(--surface);color:var(--text);font-weight:600;font-size:14px;line-height:1.35;flex:none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="flex:none;"><rect width="20" height="14" x="2" y="3" rx="2"></rect> <line x1="8" x2="16" y1="21" y2="21"></line> <line x1="12" x2="12" y1="17" y2="21"></line></svg><span>System</span></button>
+</div></div><div style="flex:1 1 600px;display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:32px"><div><h3 style="margin:0 0 8px;font-size:16px;font-weight:700">Tools</h3>
+<a href="help-article.html" style="display:flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none">Ticket extractor</a>
+<a href="help-article.html" style="display:flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none">Ticket maker</a>
+<a href="help-article.html" style="display:flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none">Refund</a>
+<a href="help-article.html" style="display:flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none">Passport checker</a>
+<a href="all-tools.html" style="display:flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none">All tools</a>
+</div><div><h3 style="margin:0 0 8px;font-size:16px;font-weight:700">Tiketo</h3>
+<a href="pricing.html" style="display:flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none">Pricing</a>
+<a href="help.html" style="display:flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none">Help</a>
+<a href="contact.html" style="display:flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none">Contact</a>
+</div><div><h3 style="margin:0 0 8px;font-size:16px;font-weight:700">Legal</h3>
+<a href="privacy.html" style="display:flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none">Terms</a>
+<a href="privacy.html" style="display:flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none">Privacy</a>
+<a href="privacy.html" style="display:flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none">Refund policy</a>
+<a href="privacy.html" style="display:flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none">Cookies</a>
+</div></div></div></div></footer>
+</div>
+</template>
+
+<script src="../js/app.js"></script>
+<script src="../js/dialogs.js"></script>
+<script>
+Tiketo.screens.desktop = class extends TiketoScreen {
+  state = { i: -1 };
+  renderVals() {
+    const say = ['That is the ticket number. It starts with three digits for the airline.', 'Correct. A PNR is the six letters and numbers that find a booking.', 'That is the flight number. It starts with the airline code.'];
+    const o = { say: say[this.state.i] || 'The answer shows here.' };
+    [0, 1, 2].forEach((i) => { o['p' + i] = this.state.i === i; o['k' + i] = () => this.setState({ i }); });
+    return o;
+  }
+};
+Tiketo.start();
+</script>
+</body>
+</html>
