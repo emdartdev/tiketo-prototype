@@ -86,7 +86,7 @@ window.Tiketo = { screens: {}, dialogs: {}, pages: [], languages: [], current: n
     const q = [];
     if (window.tiketoTheme !== 'light') q.push('theme=' + window.tiketoTheme);
     if (/ticket-editor/.test(href) && T.current && page === 'ticket-maker') q.push('template=' + (T.current.state.k || 0));
-    location.href = href + (q.length && !href.includes('?') ? '?' + q.join('&') : '');
+    location.href = href + (q.length ? (href.includes('?') ? '&' : '?') + q.join('&') : '');
   }
   T.go = (name) => open(url(name));
   const known = (name) => T.pages.some((p) => p.n === name);
@@ -148,7 +148,7 @@ window.Tiketo = { screens: {}, dialogs: {}, pages: [], languages: [], current: n
     share: () => [['Send on WhatsApp', 'toast:This is a preview, so nothing is sent.'], ['Copy link', 'copylink'], ['Send by email', 'toast:This is a preview, so nothing is sent.']],
     ticketshare: () => [['See what the passenger sees', 'ticket-shared'], ['Send on WhatsApp', 'toast:This is a preview, so nothing is sent.'], ['Copy link', 'copylink'], ['Save PDF', 'toast:This is a preview, so no file is saved.']],
     addclient: () => [['Read a ticket and add the client', 'ticket-read'], ['Type the details', 'soon'], ['Import Excel', 'soon']],
-    options: () => [['Include fare', 'soon'], ['Add many tickets', 'tickets-add'], ['Read files with a password', 'ticket-password']],
+    options: () => [['Include fare', 'soon'], ['Add many tickets', 'tickets-add'], ['Read files with a password', 'ticket-read']],
     changes: () => [['Baggage changed by Nadia Rahman', 'soon'], ['Read from ticket-rahim.pdf', 'file']]
   };
 
@@ -273,7 +273,7 @@ window.Tiketo = { screens: {}, dialogs: {}, pages: [], languages: [], current: n
   }
 
   /* Pages that exist in more than one language */
-  const TWINS = [{ en: 'index', bn: 'landing-bn', ar: 'landing-ar' }, { en: 'home', bn: 'home-bn', ar: 'home-ar', ur: 'home-ur' }, { en: 'calc-refund', bn: 'calc-refund-bn', hi: 'calc-refund-hi' }, { en: 'ticket-review', ar: 'ticket-review-ar', 'zh-Hans': 'ticket-review-zh' }];
+  const TWINS = [{ en: 'index', bn: 'landing-bn', ar: 'landing-ar' }, { en: 'home', bn: 'home-bn', ar: 'home-ar', ur: 'home-ur' }, { en: 'calc-refund', bn: 'calc-refund-bn', hi: 'calc-refund-hi' }, { en: 'ticket-read', bn: 'ticket-read-bn', ar: 'ticket-read-ar', ur: 'ticket-read-ur', hi: 'ticket-read-hi', 'zh-Hans': 'ticket-read-zh' }];
   function language(from) {
     const box = sheet('language', from), now = root.lang || 'en';
     box.append(make('<div role="dialog" aria-label="Language" class="palette"><div class="palette-top"><input type="text" aria-label="Search languages" placeholder="Search languages" autocomplete="off"><button type="button" class="plain" data-do="close!">Close</button></div><div class="palette-list langs"></div></div>'));
@@ -362,7 +362,6 @@ window.Tiketo = { screens: {}, dialogs: {}, pages: [], languages: [], current: n
 
   /* Steps that move on by themselves, as they would in the real app */
   function autoplay() {
-    if (page === 'ticket-reading') setTimeout(() => T.go('ticket-review'), 2800);
     if (page === 'signature-link') [1, 2].forEach((g, i) => setTimeout(() => { if (T.current.state.g === g - 1) T.current.setState({ g }); }, 3500 * (i + 1)));
   }
   let wait; addEventListener('resize', () => { clearTimeout(wait); wait = setTimeout(draw, 80); });
